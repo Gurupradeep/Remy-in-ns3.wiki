@@ -19,8 +19,8 @@ Optimised algorithm implemented on sender's side/within already implemented cong
 
 **Modelling the problem:**
 
--For every pending packet, decision of whether it should be sent or not.
--For a given network model and objective, choosing criteria for evaluation and evaluating the best congestion control algorithm.
+- For every pending packet, decision of whether it should be sent or not.
+- For a given network model and objective, choosing criteria for evaluation and evaluating the best congestion control algorithm.
 
 **Solution:**
 - Instead of each endpoint trying to individually optimise and use a best-effort mechanism to achieve best individual throughput, run same algorithm on all endpoints so that eventually all endpoints converge to a similar way of deciding fate of every packet.
