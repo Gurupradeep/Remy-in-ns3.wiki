@@ -26,6 +26,10 @@ Optimised algorithm implemented on sender's side/within already implemented cong
 - Instead of each endpoint trying to individually optimise and use a best-effort mechanism to achieve best individual throughput, run same algorithm on all endpoints so that eventually all endpoints converge to a similar way of deciding fate of every packet.
 - Remy is used to generate the algorithm to be implemented at every end point.
 
+
+**Implementation:**
+-A fully general solution would have to map every possible input and past actions to a decision about whent to send the packet. But it is very difficult and computationally infeasible.
+-So remy considers three state variables 
 **Results:**
 
 - Proved better than TCP Cubic, Compound TCP, TCP Vegas.
