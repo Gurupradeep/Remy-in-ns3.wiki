@@ -32,6 +32,15 @@ Optimised algorithm implemented on sender's side/within already implemented cong
 - So remy considers three state variables 
 
  1. a moving average of the inter-arrival time of acknowledgments from the receiver
+ 2. a moving average of the sender's outgoing timestamp echoed in those acknowledgments
+ 3. the ratio between the most recent round-trip-time measurement and the minimum observed so far on this connection
+
+- The RemyCC maps regions of this state space to an action: 
+ 1. a multiplier to the current congestion window
+ 2. an increment to the congestion window
+ 3. a minimum interval between outgoing packets (for pacing)
+
+- The way we map these depends on the algorithm.
 
 **Results:**
 
