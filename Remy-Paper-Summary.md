@@ -28,8 +28,10 @@ Optimised algorithm implemented on sender's side/within already implemented cong
 
 
 **Implementation:**
--A fully general solution would have to map every possible input and past actions to a decision about whent to send the packet. But it is very difficult and computationally infeasible.
--So remy considers three state variables 
+- A fully general solution would have to map every possible input and past actions to a decision about whent to send the packet. But it is very difficult and computationally infeasible.
+- So remy considers three state variables 
+
+
 **Results:**
 
 - Proved better than TCP Cubic, Compound TCP, TCP Vegas.
