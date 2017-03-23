@@ -12,4 +12,5 @@ Welcome to the Remy-in-ns3 wiki!
 
 Got a reply from Keith Winstein instructing us to read the Learnability paper mentioned in the TCP Ex Machina website.
 
-**Week 3** * Reproduced results of Remy by following the Learnability paper.
+**Week 3:** 
+* Reproduced results of Remy by following the Learnability paper.
