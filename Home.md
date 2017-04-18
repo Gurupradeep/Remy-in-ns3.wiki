@@ -20,11 +20,11 @@ Got a reply from Keith Winstein instructing us to read the Learnability paper me
 
 
 **Week 5:**
-* Understood the code of TcpRational.h and TcpRational.cc*
+* Understood the code of TcpRational.h and TcpRational.cc
 
 **Week 6:**
 * Figuring out the suitable functions to be added in ns3 and also the parameters to be used.
 * A basic skeleton code was made.
 
 **Week 7:**
-*Coding and sebugging
+* Coding and sebugging
