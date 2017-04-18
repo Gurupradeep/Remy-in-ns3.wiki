@@ -13,18 +13,17 @@ Welcome to the Remy-in-ns3 wiki!
 Got a reply from Keith Winstein instructing us to read the Learnability paper mentioned in the TCP Ex Machina website.
 
 **Week 3:** 
-* Reproduced results of Remy by following the Learnability paper.
+* Reproduced results of Remy by following the [Learnability Paper](http://web.mit.edu/keithw/www/Learnability-SIGCOMM2014.pdf).
 
 **Week 4:**
-* Understood how the machine learning part is integrated with the TCP part
-
+* Understood how the machine learning has been integrated and used with TCP.
 
 **Week 5:**
-* Understood the code of TcpRational.h and TcpRational.cc
+* Understood the code of TcpRational.h and TcpRational.cc from remy reproduce in ns2.
 
 **Week 6:**
 * Figuring out the suitable functions to be added in ns3 and also the parameters to be used.
-* A basic skeleton code was made.
+* A basic skeleton code was made, with two new files that needed to be added to ns3.
 
 **Week 7:**
-* Coding and sebugging
+* Coding and debugging of a new TCP- TCP Rational in ns3.
