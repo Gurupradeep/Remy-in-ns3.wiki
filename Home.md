@@ -23,6 +23,7 @@ Got a reply from Keith Winstein instructing us to read the Learnability paper me
 
 **Week 6:**
 * Figuring out the suitable functions to be added in ns3 and also the parameters to be used.
+* Generated all the object files using newer version of google protocol buffer.
 * A basic skeleton code was made, with two new files that needed to be added to ns3.
 
 **Week 7:**
